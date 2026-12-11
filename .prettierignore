@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.cache/
+assets/textures.json
+src/assets/textures.json
+typings/
